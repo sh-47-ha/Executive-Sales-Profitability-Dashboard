@@ -4,4 +4,4 @@ The dashboard uses Pivot Tables, Pivot Charts, KPI cards, and interactive slicer
 
 ## Dashboard Preview
 
-![Executive Summary & Profitability Dashboard](dashboard-preview.webp)
+![Executive Summary & Profitability Dashboard](dashboard-preview.png)
